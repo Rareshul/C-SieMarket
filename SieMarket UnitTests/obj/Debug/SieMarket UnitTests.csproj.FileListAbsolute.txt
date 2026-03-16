@@ -1,0 +1,37 @@
+C:\Users\rares\Desktop\siemans\PB de rezolvat\ConsoleApp1\SieMarket UnitTests\bin\Debug\e_sqlite3.dll
+C:\Users\rares\Desktop\siemans\PB de rezolvat\ConsoleApp1\SieMarket UnitTests\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.dll
+C:\Users\rares\Desktop\siemans\PB de rezolvat\ConsoleApp1\SieMarket UnitTests\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.Interface.dll
+C:\Users\rares\Desktop\siemans\PB de rezolvat\ConsoleApp1\SieMarket UnitTests\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.dll
+C:\Users\rares\Desktop\siemans\PB de rezolvat\ConsoleApp1\SieMarket UnitTests\bin\Debug\Microsoft.TestPlatform.AdapterUtilities.dll
+C:\Users\rares\Desktop\siemans\PB de rezolvat\ConsoleApp1\SieMarket UnitTests\bin\Debug\SieMarket UnitTests.dll
+C:\Users\rares\Desktop\siemans\PB de rezolvat\ConsoleApp1\SieMarket UnitTests\bin\Debug\SieMarket UnitTests.pdb
+C:\Users\rares\Desktop\siemans\PB de rezolvat\ConsoleApp1\SieMarket UnitTests\bin\Debug\ConsoleApp1.exe
+C:\Users\rares\Desktop\siemans\PB de rezolvat\ConsoleApp1\SieMarket UnitTests\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.dll
+C:\Users\rares\Desktop\siemans\PB de rezolvat\ConsoleApp1\SieMarket UnitTests\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.dll
+C:\Users\rares\Desktop\siemans\PB de rezolvat\ConsoleApp1\SieMarket UnitTests\bin\Debug\Microsoft.Data.Sqlite.dll
+C:\Users\rares\Desktop\siemans\PB de rezolvat\ConsoleApp1\SieMarket UnitTests\bin\Debug\ConsoleApp1.pdb
+C:\Users\rares\Desktop\siemans\PB de rezolvat\ConsoleApp1\SieMarket UnitTests\bin\Debug\ConsoleApp1.exe.config
+C:\Users\rares\Desktop\siemans\PB de rezolvat\ConsoleApp1\SieMarket UnitTests\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.xml
+C:\Users\rares\Desktop\siemans\PB de rezolvat\ConsoleApp1\SieMarket UnitTests\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.xml
+C:\Users\rares\Desktop\siemans\PB de rezolvat\ConsoleApp1\SieMarket UnitTests\bin\Debug\Microsoft.Data.Sqlite.xml
+C:\Users\rares\Desktop\siemans\PB de rezolvat\ConsoleApp1\SieMarket UnitTests\obj\Debug\SieMarket UnitTests.csproj.AssemblyReference.cache
+C:\Users\rares\Desktop\siemans\PB de rezolvat\ConsoleApp1\SieMarket UnitTests\obj\Debug\SieMarket UnitTests.csproj.CoreCompileInputs.cache
+C:\Users\rares\Desktop\siemans\PB de rezolvat\ConsoleApp1\SieMarket UnitTests\obj\Debug\SieMarke.5DF976B2.Up2Date
+C:\Users\rares\Desktop\siemans\PB de rezolvat\ConsoleApp1\SieMarket UnitTests\obj\Debug\SieMarket UnitTests.dll
+C:\Users\rares\Desktop\siemans\PB de rezolvat\ConsoleApp1\SieMarket UnitTests\obj\Debug\SieMarket UnitTests.pdb
+C:\Users\rares\Desktop\siemans\PB de rezolvat\ConsoleApp1\SieMarket UnitTests\bin\Debug\SieMarket UnitTests.dll.config
+C:\Users\rares\Desktop\siemans\PB de rezolvat\ConsoleApp1\SieMarket UnitTests\bin\Debug\SQLitePCLRaw.batteries_v2.dll
+C:\Users\rares\Desktop\siemans\PB de rezolvat\ConsoleApp1\SieMarket UnitTests\bin\Debug\SQLitePCLRaw.core.dll
+C:\Users\rares\Desktop\siemans\PB de rezolvat\ConsoleApp1\SieMarket UnitTests\bin\Debug\SQLitePCLRaw.provider.dynamic_cdecl.dll
+C:\Users\rares\Desktop\siemans\PB de rezolvat\ConsoleApp1\SieMarket UnitTests\bin\Debug\System.Buffers.dll
+C:\Users\rares\Desktop\siemans\PB de rezolvat\ConsoleApp1\SieMarket UnitTests\bin\Debug\System.Memory.dll
+C:\Users\rares\Desktop\siemans\PB de rezolvat\ConsoleApp1\SieMarket UnitTests\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\rares\Desktop\siemans\PB de rezolvat\ConsoleApp1\SieMarket UnitTests\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\rares\Desktop\siemans\PB de rezolvat\ConsoleApp1\SieMarket UnitTests\bin\Debug\System.Buffers.xml
+C:\Users\rares\Desktop\siemans\PB de rezolvat\ConsoleApp1\SieMarket UnitTests\bin\Debug\System.Memory.xml
+C:\Users\rares\Desktop\siemans\PB de rezolvat\ConsoleApp1\SieMarket UnitTests\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\rares\Desktop\siemans\PB de rezolvat\ConsoleApp1\SieMarket UnitTests\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\rares\Desktop\siemans\PB de rezolvat\SieMarket\SieMarket UnitTests\obj\Debug\SieMarket UnitTests.csproj.AssemblyReference.cache
+C:\Users\rares\Desktop\siemans\PB de rezolvat\SieMarket\SieMarket UnitTests\obj\Debug\SieMarket UnitTests.csproj.CoreCompileInputs.cache
+C:\Users\rares\Desktop\siemans\PB de rezolvat\SieMarket\SieMarket UnitTests\obj\Debug\SieMarket UnitTests.dll
+C:\Users\rares\Desktop\siemans\PB de rezolvat\SieMarket\SieMarket UnitTests\obj\Debug\SieMarket UnitTests.pdb
